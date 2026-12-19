@@ -86,13 +86,14 @@ section#blog.feed{padding:0 0 88px!important}
 @media (max-width:640px){section#blog.feed{padding-bottom:56px!important}.post{grid-template-columns:minmax(0,1fr) 20px;padding:20px;gap:8px 16px}.post-meta{grid-column:1/-1}}
 
 /* references */
-.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.ref{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:26px;background:#FFFFFF;border:1px solid #DCE3EE;border-radius:10px}
-.ref blockquote{margin:0;font-size:16px;line-height:1.65;color:#1E2A3B}
-.ref blockquote::before{content:"\201C";display:block;height:30px;font:800 52px/1 Montserrat,Arial,sans-serif;color:#1F5FD6}
-.ref figcaption{display:flex;flex-direction:column;gap:4px;padding-top:18px;border-top:1px solid #DCE3EE;font-size:14px;line-height:1.5;color:#5A6A80}
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ref{margin:0;aspect-ratio:1;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:26px;background:#FFFFFF;border:1px solid #DCE3EE;border-radius:10px}
+.ref blockquote{margin:0;font-size:15px;line-height:1.6;color:#1E2A3B}
+.ref blockquote::before{content:"\201C";display:block;height:28px;font:800 48px/1 Montserrat,Arial,sans-serif;color:#1F5FD6}
+.ref figcaption{display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:1px solid #DCE3EE;font-size:14px;line-height:1.5;color:#5A6A80}
 .ref-name{font:700 16px/1.35 Montserrat,Arial,sans-serif;color:#0B2545}
 .ref a{color:#1F5FD6}.ref a:hover{color:#0B2545}
-@media (max-width:900px){.refs{grid-template-columns:1fr}}
-.ref-letter{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:22px 26px;background:#FFFFFF;border:1px solid #DCE3EE;border-radius:10px;font-size:15px;line-height:1.6;color:#5A6A80}
-.ref-letter strong{font:700 16px/1.5 Montserrat,Arial,sans-serif;color:#0B2545}
+@media (max-width:1060px){.refs{gap:14px}.ref{aspect-ratio:auto;min-height:280px;padding:18px}.ref blockquote{font-size:14px}.ref figcaption{font-size:13px}}
+@media (max-width:700px){.refs{grid-template-columns:repeat(3,290px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.ref{scroll-snap-align:start;min-height:290px}}
+@media (min-width:1101px){header .navlinks{gap:16px!important;letter-spacing:.05em!important}}
+.refs:focus-visible{outline:3px solid #1F5FD6;outline-offset:4px}
