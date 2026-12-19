@@ -84,3 +84,13 @@ section#blog.feed{padding:0 0 88px!important}
 .post-go{font:700 20px/1 Montserrat,Arial,sans-serif;color:#1F5FD6;transition:transform .2s}
 .post:hover .post-go{transform:translateX(4px)}
 @media (max-width:640px){section#blog.feed{padding-bottom:56px!important}.post{grid-template-columns:minmax(0,1fr) 20px;padding:20px;gap:8px 16px}.post-meta{grid-column:1/-1}}
+
+/* references */
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.ref{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:26px;background:#FFFFFF;border:1px solid #DCE3EE;border-radius:10px}
+.ref blockquote{margin:0;font-size:16px;line-height:1.65;color:#1E2A3B}
+.ref blockquote::before{content:"\201C";display:block;height:30px;font:800 52px/1 Montserrat,Arial,sans-serif;color:#1F5FD6}
+.ref figcaption{display:flex;flex-direction:column;gap:4px;padding-top:18px;border-top:1px solid #DCE3EE;font-size:14px;line-height:1.5;color:#5A6A80}
+.ref-name{font:700 16px/1.35 Montserrat,Arial,sans-serif;color:#0B2545}
+.ref a{color:#1F5FD6}.ref a:hover{color:#0B2545}
+@media (max-width:900px){.refs{grid-template-columns:1fr}}
