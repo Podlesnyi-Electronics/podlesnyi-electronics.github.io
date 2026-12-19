@@ -68,3 +68,4 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C86F0;outline-offset:3p
 .legal{max-width:720px;display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.7}
 .legal h2{margin:20px 0 0;font:700 20px/1.3 Montserrat,Arial,sans-serif;color:#0B2545}
 .legal p,.legal ul{margin:0}
+.btn-o{background:#FFFFFF;color:#1F5FD6;border:2px solid #1F5FD6}.btn-o:hover{background:#1F5FD6;color:#FFFFFF}
