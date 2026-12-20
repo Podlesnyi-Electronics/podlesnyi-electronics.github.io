@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Matrix Specialist: building teams that avoid costly mistakes and delays — Vasilii Podlesnyi</title>
+<meta name="description" content="How to build engineering teams that avoid costly mistakes and delays at the interfaces between disciplines: a simple model of depth, breadth and connectivity.">
+<link rel="canonical" href="https://podlesnyielectronics.com/blog/matrix-specialist.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://podlesnyielectronics.com/blog/matrix-specialist.html">
+<meta property="og:title" content="The Matrix Specialist: building teams that avoid costly mistakes and delays">
+<meta property="og:description" content="How to build engineering teams that avoid costly mistakes and delays at the interfaces between disciplines: a simple model of depth, breadth and connectivity.">
+<meta property="og:image" content="https://podlesnyielectronics.com/assets/blog/matrix-specialist/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=a1sq13">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","articleSection":"Team management","headline":"The Matrix Specialist: building teams that avoid costly mistakes and delays","description":"How to build engineering teams that avoid costly mistakes and delays at the interfaces between disciplines: a simple model of depth, breadth and connectivity.","datePublished":"2026-12-20","inLanguage":"en","mainEntityOfPage":"https://podlesnyielectronics.com/blog/matrix-specialist.html","author":{"@type":"Person","@id":"https://podlesnyielectronics.com/#person","name":"Vasilii Podlesnyi","url":"https://podlesnyielectronics.com/"},"image":"https://podlesnyielectronics.com/assets/blog/matrix-specialist/og.png"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div style="font-family:'Open Sans',Arial,sans-serif;color:#1E2A3B;background:#FFFFFF">
+
+<!-- header -->
+<header style="position:sticky;top:0;z-index:5;background:#FFFFFF;border-bottom:1px solid #DCE3EE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="../index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+<svg width="40" height="40" viewBox="0 0 42 42" aria-hidden="true"><rect x="11" y="11" width="20" height="20" rx="3" fill="#0B2545"></rect><rect x="16" y="16" width="10" height="10" rx="1.5" fill="#1F5FD6"></rect><path d="M16 11V4M21 11V2M26 11V4M16 31v7M21 31v9M26 31v7M11 16H4M11 21H2M11 26H4M31 16h7M31 21h9M31 26h7" stroke="#0B2545" stroke-width="2" stroke-linecap="round" fill="none"></path></svg>
+<span style="border-left:2px solid #1F5FD6;padding-left:12px;display:flex;flex-direction:column;gap:2px">
+<span style="font:800 13px/1.2 Montserrat,Arial,sans-serif;color:#0B2545;letter-spacing:.04em">VASILII PODLESNYI</span>
+<span class="hd-sub" style="font:500 12px/1.2 Montserrat,Arial,sans-serif;color:#5A6A80">9+ years of hardware engineering</span>
+</span>
+</a>
+<nav class="nav navlinks" aria-label="Sections" style="display:flex;gap:22px;margin-left:auto;font:700 12px/1 Montserrat,Arial,sans-serif;letter-spacing:.08em;flex-wrap:wrap">
+<a href="../index.html">HOME</a><a href="../blog.html" style="color:#1F5FD6">BLOG</a><a href="#contact">CONTACT</a>
+</nav>
+<a class="btn btn-p" href="../assets/Vasilii-Podlesnyi-CV.pdf" target="_blank" rel="noopener" download="CV - Hardware Lead and Architect - Vasilii Podlesnyi.pdf">Download CV</a>
+</div>
+</header>
+<main id="main">
+<article style="padding:64px 0 88px">
+<div class="wrap">
+<div class="art">
+<header style="display:flex;flex-direction:column;gap:18px;margin-bottom:34px">
+<div class="art-meta"><span>Team management</span><span><time datetime="2026-12-20">20 December 2026</time></span><span>5 min read</span></div>
+<h1 class="art-title">The Matrix Specialist: building teams that avoid costly mistakes and delays</h1>
+</header>
+<figure class="fig" style="margin-top:0"><img src="../assets/blog/matrix-specialist/cover-slide.webp?v=3" width="1560" height="600" alt="The Matrix Specialist. R&amp;D competency model: Depth × Breadth × Connectivity" style="border-radius:12px"></figure>
+<nav class="toc" aria-label="Contents"><details><summary class="toc-h">Contents</summary><ol>
+<li><a href="#way-out">So where is the way out?</a></li>
+<li><a href="#skills-today">How do teams measure skills today?</a></li>
+<li><a href="#methodology">The Matrix Specialist methodology</a></li>
+<li class="toc-sub"><a href="#towers-bridges">How to measure towers and bridges</a></li>
+<li class="toc-sub"><a href="#role-matrix">Every role has its own matrix</a></li>
+<li><a href="#in-practice">The Matrix Specialist in practice</a></li>
+<li class="toc-sub"><a href="#ripple-test">For developers: the ripple test</a></li>
+<li class="toc-sub"><a href="#team-leads">For team leads: measure the bridges</a></li>
+<li class="toc-sub"><a href="#hr-rd">For HR and R&amp;D heads: motivate teams to grow both</a></li>
+<li><a href="#where-to-start">Guide: how to build Matrix Specialists today</a></li>
+</ol></details></nav>
+
+<p class="art-lead">Did you know that <b>the most expensive mistakes and the longest delays</b> in a project rarely come from the hard issues? They come from <b>the silly, obvious ones</b>. The ones that make the whole team stare at the board and ask: “How did we miss that?” And do you know where they hide? Not in the fundamentals. Not deep inside one engineer’s discipline. They hide <b>in the interfaces between disciplines</b>.</p>
+<p>Want examples? I will take them mostly from hardware, and you will see the same in your field.</p>
+<ul>
+<li>A microcontroller was chosen without checking its memory size.</li>
+<li>A connector was chosen without checking its fit in the assembly.</li>
+<li>A safety capacitor was chosen without a RoHS or safety certificate.</li>
+<li>A part went into the BOM with an unknown end-of-life and procurement status.</li>
+</ul>
+<p>In cases like these, it is impossible to name one person responsible. The issue sits at the interface between disciplines, so the question is interdisciplinary.</p>
+<h2 id="way-out">So where is the way out?</h2>
+<p>The first solution is <b>a process</b>: build and improve QA reviews, where teams check each other’s decisions. I have a lot of experience with this, and I will show how I organize it in future articles.</p>
+<p>Still, <b>a process alone is not enough</b>. A review comes after the decision is made, so <b>issues are found late</b>, when fixing them already costs time. And every extra review slows the project down.</p>
+<p>The missing piece, and the topic of this article, comes from <b>team building</b>: growing <b>a team of Matrix Specialists</b>. Together with a good process, it closes the issue completely. Below I explain who they are and how to build such a team.</p>
+
+<h2 id="skills-today">How do teams measure skills today?</h2>
+<p>To grow a team, you need to manage its growth. To manage it, <b>you need metrics</b>.</p>
+<p>Team development models have changed over time: from I-shaped to T-shaped, then π-shaped and comb-shaped. In practice, the comb-shaped model turned into what is often wrongly called <b>a skill matrix</b>, with skills in rows and knowledge levels in columns. It is not a real matrix. It is <b>just a table</b>: nothing links one discipline to another. So I will not call it a matrix. For me, it is a <b>skill table</b>.</p>
+<p>So why is the skill table not enough? It simply describes a person as <b>a walking encyclopedia</b>. Being a walking encyclopedia is not enough to keep a project on track, without delays and wasted money.</p>
+<p>The model does not show how a person proactively applies knowledge from different disciplines to <b>close interdisciplinary gaps in time</b>, and to foresee how a mistake in one area will affect another. Below I show how to improve it so it measures this too.</p>
+<figure class="fig fig-w"><img src="../assets/blog/matrix-specialist/letters.webp?v=5" width="1600" height="595" loading="lazy" alt="I, T, pi and comb shapes and a skill table: they show what you know, not how it connects"></figure>
+
+<h2 id="methodology">The Matrix Specialist methodology</h2>
+<p>A skill table has rows and columns, with no links between its cells. To get a Matrix Specialist, <b>link the cells to each other</b>.</p>
+<figure class="fig fig-w"><img src="../assets/blog/matrix-specialist/pair.webp?v=9" width="1634" height="616" loading="lazy" alt="Four by four matrix of electronics, mechanical, firmware and certification: depth on the diagonal, connectivity off it"></figure>
+<ul>
+<li><b>Depth is the diagonal.</b> How strong the person is in each discipline.</li>
+<li><b>Breadth is the number of filled diagonal cells.</b> How many disciplines the person knows.</li>
+<li><b>Connectivity is everything off the diagonal.</b> How well the person handles the interfaces between disciplines when making a decision.</li>
+</ul>
+<p>The matrix is not mirrored. Its two halves use two approaches to assessing connectivity:</p>
+<ul>
+<li><b>Above the diagonal: impact.</b> How the developer assesses the impact of their own decisions on other disciplines.</li>
+<li><b>Below the diagonal: anticipation.</b> How the developer anticipates the decisions their colleagues will make.</li>
+</ul>
+<p>To picture it, imagine depth as towers and connectivity as bridges.</p>
+<figure class="fig fig-w"><img src="../assets/blog/matrix-specialist/towers.webp" width="1640" height="703" loading="lazy" alt="Seven towers of different height joined by thick and thin bridges"></figure>
+
+<h3 id="towers-bridges">How to measure towers and bridges</h3>
+<p>The towers are depth, turned the other way: the deeper the knowledge, the taller the tower. Depth has four levels.</p>
+<p><b>In neighboring disciplines, Aware is enough:</b> engineers speak the common language and know when to raise a flag and who to call.</p>
+<div class="tbl"><table>
+<thead><tr><th>Level</th><th>Depth</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td><span class="sq sq0"></span>0</td><td>None</td><td>No knowledge or experience</td></tr>
+<tr><td><span class="sq sq1"></span>1</td><td>Aware</td><td>Simple tasks, rough estimates, needs training or mentoring</td></tr>
+<tr><td><span class="sq sq2"></span>2</td><td>Practitioner</td><td>Routine tasks, reasonable estimates, hands-on experience</td></tr>
+<tr><td><span class="sq sq3"></span>3</td><td>Expert</td><td>Complex tasks, precise estimates, teaches and consults</td></tr>
+</tbody>
+</table></div>
+<p>The bridges are connectivity. Connectivity has three levels, based on how proactively a team member sees the interfaces between disciplines and uses them in their work.</p>
+<div class="tbl"><table>
+<thead><tr><th>Level</th><th>Connectivity</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td><span class="sq sqo sq0"></span>0</td><td>Blind</td><td>Misses interfaces between disciplines</td></tr>
+<tr><td><span class="sq sqo sq2"></span>1</td><td>Triggered</td><td>Has a hunch, involves the right people</td></tr>
+<tr><td><span class="sq sqo sq3"></span>2</td><td>Integrate</td><td>Does it right from the start, no outside experts needed</td></tr>
+</tbody></table></div>
+
+<h3 id="role-matrix">Every role has its own matrix</h3>
+<p>Not everyone needs every bridge at full strength. The key interfaces change from one discipline to another. So build the matrices your own team needs, based on your product and its architecture.</p>
+<figure class="fig fig-w"><img src="../assets/blog/matrix-specialist/product.webp?v=2" width="1752" height="672" loading="lazy" alt="Target matrices for an electronics, a firmware and a certification engineer"></figure>
+
+<h2 id="in-practice">The Matrix Specialist in practice</h2>
+<h3 id="ripple-test">For developers: the ripple test</h3>
+<p>If you are a developer, stop before a key decision and ask: how far will it ripple, and which teams will it touch?</p>
+<figure class="fig"><img src="../assets/blog/matrix-specialist/ripple.webp?v=3" width="1134" height="738" loading="lazy" alt="Ripple test: switching the MCU family to cut BOM cost ripples into firmware, certification, product management, procurement, software and mechanical" style="border-radius:12px"></figure>
+
+<h3 id="team-leads">For team leads: measure the bridges</h3>
+<p>Start measuring bridges:</p>
+<ol>
+<li><b>Hiring: interface interview.</b><br>Ask: “Tell me about a decision that backfired in another discipline.”</li>
+<li><b>Team management: ripple test.</b><br>Teach team members to run the ripple test before every key decision.</li>
+<li><b>Development management: interface review.</b><br>Watch how team members spot interfaces in their work and in reviews.</li>
+<li><b>Performance review: cross-team feedback.</b><br>Ask other departments how your team members handle interfaces with them.</li>
+</ol>
+
+<h3 id="hr-rd">For HR and R&amp;D heads: motivate teams to grow both</h3>
+<p>HR and R&amp;D heads should build towers and bridges into roadmaps, gate and performance reviews, so every career step needs a taller tower and stronger bridges.</p>
+<figure class="fig fig-w"><img src="../assets/blog/matrix-specialist/ladder.webp?v=2" width="1732" height="648" loading="lazy" alt="Career ladder: each step needs a taller tower and stronger bridges"></figure>
+
+<h2 id="where-to-start">Guide: how to build Matrix Specialists today</h2>
+<p>You do not need a new HR system. Build the model and fill it in with three steps:</p>
+<ul class="check">
+<li><span class="step">Step 1</span><b>Build a skill table.</b><br>List the disciplines your team needs and the depth of each team member.</li>
+<li><span class="step">Step 2</span><b>Build a Matrix Specialist template.</b><br>Add the bridges: the key interfaces between disciplines for each role.</li>
+<li><span class="step">Step 3</span><b>Find your first bridge.</b><br>Take the five most expensive changes in your last project. For each one, write the two disciplines at the interface. A pair that repeats shows your first bridge.</li>
+</ul>
+<p class="art-close">Let’s build bridges.</p>
+
+<div class="art-by"><img src="../assets/avatar.jpg" width="96" height="96" alt="Vasilii Podlesnyi" loading="lazy"><div><p class="by-k">Written by</p><p class="by-n">Vasilii Podlesnyi</p><p class="by-r">Hardware Lead &amp; Architect | Blog author</p><div class="by-links"><a href="https://www.linkedin.com/in/vpodlesnyi" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.25H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a><a href="https://podlesnyielectronics.com/" aria-label="Home page" title="podlesnyielectronics.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z"/></svg></a></div></div></div>
+<div class="art-end">
+<form class="sub" action="https://buttondown.com/api/emails/embed-subscribe/podlesnyielectronics" method="post" target="_blank">
+<label for="sub-art">Let’s not lose each other. Subscribe to get new articles by email.</label>
+<div class="sub-row"><input id="sub-art" type="email" name="email" required autocomplete="email" placeholder="you@example.com"><input type="hidden" name="embed" value="1"><button class="btn btn-p" type="submit">Subscribe</button></div>
+<p class="sub-note">One email per new article. You confirm by email first, and you can unsubscribe at any time. <a href="../privacy.html">Privacy</a></p>
+</form>
+</div>
+<p style="margin-top:32px"><a class="btn btn-o" href="../blog.html">← All articles</a></p>
+</div>
+</div>
+</article>
+
+</main>
+
+<!-- contact -->
+<footer id="contact" style="background:#071A33;color:#B9C8DF;padding:64px 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font:800 24px/1.2 Montserrat,Arial,sans-serif;color:#FFFFFF">Let's build your next device</span><span style="font-size:15px"><a class="hv2" href="mailto:podlesnyielectronics@gmail.com" style="color:#B9C8DF">podlesnyielectronics@gmail.com</a> · <a class="hv2" href="https://www.linkedin.com/in/vpodlesnyi" target="_blank" rel="noopener" style="color:#B9C8DF">LinkedIn</a> · <a class="hv2" href="https://github.com/vpodlesnyi" target="_blank" rel="noopener" style="color:#B9C8DF">GitHub</a> · <a class="hv2" href="../privacy.html" style="color:#B9C8DF">Impressum &amp; Privacy</a></span></div>
+<a class="btn btn-p" href="../assets/Vasilii-Podlesnyi-CV.pdf" target="_blank" rel="noopener" download="CV - Hardware Lead and Architect - Vasilii Podlesnyi.pdf">Download CV</a>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
