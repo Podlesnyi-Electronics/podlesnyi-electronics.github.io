@@ -149,4 +149,4 @@ section#blog.feed{padding:0 0 88px!important}
 .mstep p{flex:1;margin:0}
 .mstep .fig{flex:none;width:275px;margin:0}.mstep .fig img{border-radius:4px}
 @media (max-width:600px){.mstep{flex-direction:column;align-items:stretch}.mstep .fig{width:275px;margin:0 auto}}
-.mstep-t{flex:1}.mstep-t p{margin:0}.mstep-t p+p{margin-top:12px}
+.mstep-t{flex:1}.mstep-t p{margin:0}.mstep-t p+p{margin-top:8px}
