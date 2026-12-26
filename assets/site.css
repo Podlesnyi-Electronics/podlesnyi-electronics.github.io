@@ -145,3 +145,7 @@ section#blog.feed{padding:0 0 88px!important}
 
 .fig-w{width:auto;margin-left:0;transform:none}.fig-sq img{max-width:100%}
 .fig img{box-sizing:border-box}
+.mstep{display:flex;gap:28px;align-items:center;margin:18px 0}
+.mstep p{flex:1;margin:0}
+.mstep .fig{flex:none;width:230px;margin:0}
+@media (max-width:600px){.mstep{flex-direction:column;align-items:stretch}.mstep .fig{width:230px;margin:0 auto}}
