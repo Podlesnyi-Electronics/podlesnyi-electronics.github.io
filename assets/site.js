@@ -55,16 +55,6 @@ function startBg(cv, sec) {
 var cv = document.getElementById('hero-bg');
 if (cv) startBg(cv, cv.parentNode);
 
-// numbers count up once
-if (!still) document.querySelectorAll('[data-count]').forEach(function (el) {
-  var end = parseInt(el.textContent.replace(/\D/g, ''), 10), t0 = performance.now();
-  (function step(now) {
-    var x = Math.max(0, Math.min(1, (now - t0) / 1600));
-    el.textContent = Math.round(end * (1 - Math.pow(1 - x, 3))).toLocaleString('en-US');
-    if (x < 1) requestAnimationFrame(step);
-  })(t0);
-});
-
 // career timeline
 var tl = document.getElementById('timeline');
 if (!tl) return;
