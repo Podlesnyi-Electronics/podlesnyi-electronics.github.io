@@ -55,6 +55,23 @@ function startBg(cv, sec) {
 var cv = document.getElementById('hero-bg');
 if (cv) startBg(cv, cv.parentNode);
 
+// photos open large on click; without dialog support the link opens the image
+document.querySelectorAll('[data-zoom]').forEach(function (a) {
+  if (!window.HTMLDialogElement) return;
+  a.addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var d = document.createElement('dialog'), img = new Image(), b = document.createElement('button');
+    d.className = 'zoom'; d.setAttribute('aria-label', a.querySelector('img').alt);
+    img.alt = a.querySelector('img').alt; img.src = a.href;
+    b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Close');
+    d.append(img, b); document.body.append(d);
+    d.addEventListener('click', function () { d.close(); });
+    d.addEventListener('close', function () { d.remove(); a.focus({ preventScroll: true }); });
+    d.showModal();
+  });
+});
+
 // career timeline
 var tl = document.getElementById('timeline');
 if (!tl) return;
