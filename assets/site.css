@@ -150,3 +150,7 @@ section#blog.feed{padding:0 0 88px!important}
 .mstep .fig{flex:none;width:275px;margin:0}.mstep .fig img{border-radius:4px}
 @media (max-width:600px){.mstep{flex-direction:column;align-items:stretch}.mstep .fig{width:275px;margin:0 auto}}
 .mstep-t{flex:1}.mstep-t p{margin:0}.mstep-t p+p{margin-top:8px}
+.xc{display:inline-block;width:44px;height:30px;line-height:30px;text-align:center;border:1px solid #D4D4D4;background:#fff;font:600 15px/30px "Segoe UI",Arial,sans-serif;color:#1F4E79}
+.xd1{background:#DDEBF7}.xd2{background:#BDD7EE}.xd3{background:#9BC2E6}
+.xo0,.xo1,.xo2{color:#843C0C}.xo1{background:#FCE4D6}.xo2{background:#F4B084}
+.tbl td{vertical-align:middle}.xc{vertical-align:middle}
