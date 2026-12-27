@@ -186,3 +186,4 @@ section#blog.feed{padding:88px 0!important}
 .pj-links a:hover{background:#1F5FD6;border-color:#1F5FD6;color:#FFFFFF}
 @media (pointer:coarse){.pj-links a{min-height:44px}}
 .spec th{width:38%;background:none!important;border-top:1px solid #DCE3EE;font:600 15px/1.5 'Open Sans',Arial,sans-serif!important;letter-spacing:0!important}.spec tr:first-child>*{border-top:0}.spec td{font-weight:400!important;color:#1E2A3B!important;white-space:normal!important}
+.vid video{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:10px;background:#071A33}
