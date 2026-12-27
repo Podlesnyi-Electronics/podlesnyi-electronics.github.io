@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0B2545">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=a1sq28">
+<link rel="stylesheet" href="assets/site.css?v=p1f27a">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://podlesnyielectronics.com/#site", "url": "https://podlesnyielectronics.com/", "name": "Vasilii Podlesnyi", "inLanguage": "en"}, {"@type": "ProfilePage", "@id": "https://podlesnyielectronics.com/", "url": "https://podlesnyielectronics.com/", "mainEntity": {"@type": "Person", "@id": "https://podlesnyielectronics.com/#person", "name": "Vasilii Podlesnyi", "jobTitle": "Hardware Lead & Architect", "description": "Hardware lead and architect with 9+ years in powertrain, energy, robotics and IoT. I lead products from prototype through NPI to production.", "url": "https://podlesnyielectronics.com/", "image": "https://podlesnyielectronics.com/assets/avatar.jpg", "email": "mailto:podlesnyielectronics@gmail.com", "worksFor": {"@type": "Organization", "name": "go-e GmbH"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Peter the Great St. Petersburg Polytechnic University"}, "knowsAbout": ["Power electronics", "Motor drives", "EMC", "High-speed PCB design", "Battery-powered devices", "NPI"], "sameAs": ["https://www.linkedin.com/in/vpodlesnyi", "https://github.com/vpodlesnyi"]}}]}</script>
 </head>
 <body>
@@ -95,17 +95,21 @@
 </div>
 </section>
 
-<!-- portfolio -->
+<!-- portfolio feed: one <article class="card pj"> per project; tag is Powertrain, Energy, Robotics or IoT -->
 <section id="portfolio" style="padding:88px 0;background:#0B2545">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
 <div style="display:flex;flex-direction:column;gap:14px"><h2 style="margin:0;display:flex;align-items:center;gap:14px;font:800 clamp(26px,3.4vw,36px)/1.1 Montserrat,Arial,sans-serif;letter-spacing:.06em;color:#FFFFFF"><span aria-hidden="true" style="flex:none;width:32px;height:4px;border-radius:2px;background:#4C86F0"></span>PORTFOLIO</h2></div>
-<div style="background:#071A33;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:clamp(26px,3.5vw,40px);display:flex;flex-direction:column;gap:18px;align-items:flex-start">
-<svg width="220" height="44" viewBox="0 0 220 44" aria-hidden="true" style="display:block;flex:none"><path d="M14 32H70L90 12H126" fill="none" stroke="#4C86F0" stroke-width="4"/><path d="M134 12H206" fill="none" stroke="#4C86F0" stroke-width="4" stroke-dasharray="5 9" stroke-opacity=".75"/><circle cx="12" cy="32" r="8" fill="#FFFFFF"/><circle cx="208" cy="12" r="7" fill="#071A33" stroke="#FFFFFF" stroke-width="3"/></svg>
-<div style="display:flex;flex-direction:column;gap:10px">
-<span style="font:700 12px/1.2 Montserrat,Arial,sans-serif;letter-spacing:.12em;color:#8FB4FF">IN DEVELOPMENT</span>
-<h3 style="margin:0;font:700 clamp(20px,2.2vw,24px)/1.3 Montserrat,Arial,sans-serif;color:#FFFFFF">Project pages are on the way</h3>
-<p style="margin:0;font-size:16px;line-height:1.65;color:#B9C8DF;max-width:620px">Until then, the career section below covers the products I have worked on and the results.</p>
-</div>
+<div class="cards">
+<article class="card pj">
+<a class="pj-pic" href="portfolio/pmsm-controller.html" tabindex="-1" aria-hidden="true"><img src="assets/portfolio/pmsm-controller/thumb.webp" width="800" height="420" loading="lazy" alt=""></a>
+<div class="card-b"><span class="pj-tag">Powertrain</span><h3 class="card-t"><a href="portfolio/pmsm-controller.html">500 W PMSM motor controller</a></h3><p class="post-text">Three-phase controller for a permanent magnet synchronous motor. 12–75&nbsp;V input, up to 9&nbsp;A output, isolated CAN.</p>
+<div class="pj-links"><a href="portfolio/pmsm-controller.html" aria-label="Description: 500 W PMSM motor controller">Description</a><a href="https://github.com/vpodlesnyi/PMSM_500W_Controller" target="_blank" rel="noopener" aria-label="GitHub: 500 W PMSM motor controller">GitHub <span aria-hidden="true">↗︎</span></a></div></div>
+</article>
+<article class="card pj">
+<a class="pj-pic" href="portfolio/buck-converter.html" tabindex="-1" aria-hidden="true"><img src="assets/portfolio/buck-converter/thumb.webp" width="800" height="420" loading="lazy" alt=""></a>
+<div class="card-b"><span class="pj-tag">Energy</span><h3 class="card-t"><a href="portfolio/buck-converter.html">7.5 kW synchronous buck converter</a></h3><p class="post-text">Steps up to 310&nbsp;V down to 48&nbsp;V at up to 160&nbsp;A. Isolated gate drivers with negative bias and isolated feedback.</p>
+<div class="pj-links"><a href="portfolio/buck-converter.html" aria-label="Description: 7.5 kW synchronous buck converter">Description</a><a href="https://github.com/vpodlesnyi/SynchrBuckConverter" target="_blank" rel="noopener" aria-label="GitHub: 7.5 kW synchronous buck converter">GitHub <span aria-hidden="true">↗︎</span></a></div></div>
+</article>
 </div>
 </div>
 </section>

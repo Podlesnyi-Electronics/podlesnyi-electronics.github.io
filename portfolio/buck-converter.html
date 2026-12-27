@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>7.5 kW synchronous buck converter — Vasilii Podlesnyi</title>
+<meta name="description" content="Steps up to 310 V down to 48 V at up to 160 A. Isolated gate drivers with negative bias and isolated feedback.">
+<link rel="canonical" href="https://podlesnyielectronics.com/portfolio/buck-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://podlesnyielectronics.com/portfolio/buck-converter.html">
+<meta property="og:title" content="7.5 kW synchronous buck converter">
+<meta property="og:description" content="Steps up to 310 V down to 48 V at up to 160 A. Isolated gate drivers with negative bias and isolated feedback.">
+<meta property="og:image" content="https://podlesnyielectronics.com/assets/portfolio/buck-converter/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=p1f27a">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div style="font-family:'Open Sans',Arial,sans-serif;color:#1E2A3B;background:#FFFFFF">
+
+<!-- header -->
+<header style="position:sticky;top:0;z-index:5;background:#FFFFFF;border-bottom:1px solid #DCE3EE">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;min-height:76px;flex-wrap:wrap">
+<a href="../index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+<svg width="40" height="40" viewBox="0 0 42 42" aria-hidden="true"><rect x="11" y="11" width="20" height="20" rx="3" fill="#0B2545"></rect><rect x="16" y="16" width="10" height="10" rx="1.5" fill="#1F5FD6"></rect><path d="M16 11V4M21 11V2M26 11V4M16 31v7M21 31v9M26 31v7M11 16H4M11 21H2M11 26H4M31 16h7M31 21h9M31 26h7" stroke="#0B2545" stroke-width="2" stroke-linecap="round" fill="none"></path></svg>
+<span style="border-left:2px solid #1F5FD6;padding-left:12px;display:flex;flex-direction:column;gap:2px">
+<span style="font:800 13px/1.2 Montserrat,Arial,sans-serif;color:#0B2545;letter-spacing:.04em">VASILII PODLESNYI</span>
+<span class="hd-sub" style="font:500 12px/1.2 Montserrat,Arial,sans-serif;color:#5A6A80">Hardware Lead &amp; Architect</span>
+</span>
+</a>
+<nav class="nav navlinks" aria-label="Sections" style="display:flex;gap:22px;margin-left:auto;font:700 12px/1 Montserrat,Arial,sans-serif;letter-spacing:.08em;flex-wrap:wrap">
+<a href="../index.html">HOME</a><a href="../index.html#portfolio" style="color:#1F5FD6">PORTFOLIO</a><a href="../blog.html">BLOG</a><a href="#contact">CONTACT</a>
+</nav>
+<a class="btn btn-p" href="../assets/Vasilii-Podlesnyi-CV.pdf" target="_blank" rel="noopener" download="CV - Hardware Lead and Architect - Vasilii Podlesnyi.pdf">Download CV</a>
+</div>
+</header>
+<main id="main">
+<article style="padding:64px 0 88px">
+<div class="wrap">
+<div class="art">
+<header style="display:flex;flex-direction:column;gap:18px;margin-bottom:34px">
+<span class="pj-tag">Energy</span>
+<h1 class="art-title">7.5 kW synchronous buck converter</h1>
+<p style="margin:0;font-size:17px;line-height:1.5"><strong style="color:#0B2545">Owner:</strong> from architecture to integration into the robot.</p>
+</header>
+<p class="art-lead">A high-power DC/DC board that turns up to 310&nbsp;V into a 48&nbsp;V rail and delivers up to 7.5&nbsp;kW. The U-shaped PCB carries two identical power stages, one on each side.</p>
+<figure class="fig"><img src="../assets/portfolio/buck-converter/cover.webp" width="1600" height="840" alt="Photo of the 7.5 kW buck converter board with two large inductors"></figure>
+<h2>Key specifications</h2>
+<div class="tbl spec"><table><tbody>
+<tr><th scope="row">Input voltage</th><td>Up to 310&nbsp;V</td></tr>
+<tr><th scope="row">Output voltage</th><td>48&nbsp;V</td></tr>
+<tr><th scope="row">Output current</th><td>Up to 160&nbsp;A</td></tr>
+<tr><th scope="row">Power</th><td>Up to 7.5&nbsp;kW</td></tr>
+<tr><th scope="row">Switching frequency</th><td>100&nbsp;kHz</td></tr>
+<tr><th scope="row">PCB</th><td>4 layers, 135 × 135&nbsp;mm, U-shaped</td></tr>
+<tr><th scope="row">Design tool</th><td>Altium Designer</td></tr>
+</tbody></table></div>
+<h2>What is on the board</h2>
+<ul>
+<li><b>Two power stages:</b> each has its own input, half-bridge and inductor. Both feed one 48&nbsp;V output.</li>
+<li><b>Switches:</b> 650&nbsp;V MOSFETs in a synchronous half-bridge.</li>
+<li><b>Gate drive:</b> isolated drivers with +15&nbsp;V / −5&nbsp;V supplies. The negative bias helps to prevent false turn-on.</li>
+<li><b>Feedback:</b> isolated feedback nets.</li>
+</ul>
+<figure class="fig"><img src="../assets/portfolio/buck-converter/view-2.webp" width="1600" height="840" loading="lazy" alt="Component side of the buck converter with output capacitors, gate drivers and control connectors"><figcaption>3D model, the other side: output capacitors, gate drivers and control connectors.</figcaption></figure>
+<h2>Design files</h2>
+<p>The schematic, PCB layout and 3D model are open on GitHub.</p>
+<p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px"><a class="btn btn-p" href="https://github.com/vpodlesnyi/SynchrBuckConverter" target="_blank" rel="noopener">View on GitHub&nbsp;<span aria-hidden="true">↗︎</span></a><a class="btn btn-o" href="../index.html#portfolio">← All projects</a></p>
+</div>
+</div>
+</article>
+
+</main>
+
+<!-- contact -->
+<footer id="contact" style="background:#071A33;color:#B9C8DF;padding:64px 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font:800 24px/1.2 Montserrat,Arial,sans-serif;color:#FFFFFF">Let's build your next device</span><span style="font-size:15px"><a class="hv2" href="mailto:podlesnyielectronics@gmail.com" style="color:#B9C8DF">podlesnyielectronics@gmail.com</a> · <a class="hv2" href="https://www.linkedin.com/in/vpodlesnyi" target="_blank" rel="noopener" style="color:#B9C8DF">LinkedIn</a> · <a class="hv2" href="https://github.com/vpodlesnyi" target="_blank" rel="noopener" style="color:#B9C8DF">GitHub</a> · <a class="hv2" href="../privacy.html" style="color:#B9C8DF">Impressum &amp; Privacy</a></span></div>
+<a class="btn btn-p" href="../assets/Vasilii-Podlesnyi-CV.pdf" target="_blank" rel="noopener" download="CV - Hardware Lead and Architect - Vasilii Podlesnyi.pdf">Download CV</a>
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
