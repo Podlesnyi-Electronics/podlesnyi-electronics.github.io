@@ -61,13 +61,28 @@ document.querySelectorAll('[data-zoom]').forEach(function (a) {
   a.addEventListener('click', function (e) {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
-    var d = document.createElement('dialog'), alt = a.querySelector('img').alt, film = /\.mp4$/.test(a.href), m = document.createElement(film ? 'video' : 'img'), b = document.createElement('button');
-    d.className = 'zoom'; d.setAttribute('aria-label', alt);
-    if (film) { m.muted = m.controls = m.autoplay = m.playsInline = true; m.width = m.height = 720; } else m.alt = alt;
-    m.src = a.href;
-    b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Close');
-    d.append(m, b); document.body.append(d);
-    d.addEventListener('click', function (e) { if (!film || e.target !== m) d.close(); });
+    var d = document.createElement('dialog'), set = [].slice.call(a.parentNode.querySelectorAll('[data-zoom]')), at = set.indexOf(a), m;
+    function button(name, text, cls, act) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = cls; b.textContent = text; b.setAttribute('aria-label', name);
+      b.addEventListener('click', function (e) { e.stopPropagation(); act(); }); d.append(b);
+    }
+    function show() {
+      var link = set[at], alt = link.querySelector('img').alt, film = /\.mp4$/.test(link.href), old = m;
+      m = document.createElement(film ? 'video' : 'img');
+      if (film) { m.muted = m.controls = m.autoplay = m.playsInline = true; m.width = m.height = 720; } else m.alt = alt;
+      m.src = link.href; d.setAttribute('aria-label', alt);
+      if (old) { if (old.pause) old.pause(); old.replaceWith(m); } else d.prepend(m);
+    }
+    function next() { at = (at + 1) % set.length; show(); }
+    d.className = 'zoom'; show();
+    button('Close', '×', '', function () { d.close(); });
+    if (set.length > 1) {
+      button('Next', '›', 'zoom-next', next);
+      d.addEventListener('keydown', function (e) { if (/^Arrow(Left|Right)$/.test(e.key) && e.target !== m) next(); });
+    }
+    document.body.append(d);
+    d.addEventListener('click', function (e) { if (e.target.tagName !== 'VIDEO') d.close(); });
     d.addEventListener('close', function () { d.remove(); a.focus({ preventScroll: true }); });
     d.showModal();
   });

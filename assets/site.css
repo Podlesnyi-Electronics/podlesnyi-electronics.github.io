@@ -79,15 +79,17 @@ a:focus-visible,button:focus-visible{outline:2px solid #4C86F0;outline-offset:3p
 .cr-pic span{position:absolute;right:6px;bottom:6px;width:22px;height:22px;border-radius:4px;background:rgba(11,37,69,.8);color:#FFFFFF;font:700 16px/22px Montserrat,Arial,sans-serif;text-align:center}
 .zoom{padding:0;border:0;background:none;max-width:none;max-height:none;margin:auto;cursor:zoom-out}.zoom::backdrop{background:rgba(7,26,51,.88)}
 .zoom img,.zoom video{display:block;width:auto;height:auto;max-width:94vw;max-height:88vh;border-radius:8px}
-.zoom button{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:6px;background:rgba(11,37,69,.8);color:#FFFFFF;font:700 24px/1 Montserrat,Arial,sans-serif;cursor:pointer}
+.zoom button{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;border-radius:6px;background:rgba(11,37,69,.8);color:#FFFFFF;font:700 24px/1 Montserrat,Arial,sans-serif;cursor:pointer}.zoom .zoom-next{top:50%;margin-top:-22px;font-size:30px}
 .zoom video{background:#000000;cursor:auto}.pic-top>div:nth-child(2){margin-right:0!important}.pic-top .cr-pic{top:20px;width:148px;height:96px}
 @media (min-width:1800px){.zoom img,.zoom video{max-width:78vw;max-height:73vh}}@media (min-width:2400px){.zoom img,.zoom video{max-width:62vw;max-height:58vh}}@media (min-width:3200px){.zoom img,.zoom video{max-width:47vw;max-height:44vh}}
 @media (max-width:1100px){.has-pic>div:nth-child(-n+2){margin-right:0}.has-pic .cr-pic{top:auto;bottom:10px;right:18px;width:74px;height:48px;border-radius:6px}.cr-pic span{right:3px;bottom:3px;width:16px;height:16px;font-size:12px;line-height:16px}.cr-pic svg{width:8px;height:8px}}
-/* card with two pictures, the first one on the left */
-.pic-two>div:first-child{margin-right:330px}.pic-two .cr-pic:has(+.cr-pic){right:184px}
-@media (max-width:1240px){.pic-two>div:first-child{margin-right:0}.pic-two .cr-pic{top:auto;bottom:10px;right:18px;width:74px;height:48px}.pic-two .cr-pic:has(+.cr-pic){right:100px}}
-@media (max-width:640px){.pic-two .cr-pic{width:50px}.pic-two .cr-pic:has(+.cr-pic){right:74px}}
-@media (max-width:345px){.pic-two .cr-pic+.cr-pic{display:none}}
+/* card with two pictures: the first one in front, the second looks out from behind it */
+.pic-two{isolation:isolate}.pic-two>div:first-child{margin-right:214px}
+.pic-two .cr-pic{right:70px;z-index:1;border-color:#FFFFFF;box-shadow:0 0 0 1px #FFFFFF,4px 2px 12px rgba(11,37,69,.35)}
+.pic-two .cr-pic+.cr-pic{right:26px;z-index:0;transform:scale(.88);transform-origin:right center;border-color:#DCE3EE;box-shadow:none}
+@media (max-width:1100px){.pic-two>div:first-child{margin-right:0}.pic-two .cr-pic{right:48px}.pic-two .cr-pic+.cr-pic{right:18px}}
+@media (max-width:640px){.pic-two .cr-pic{width:66px}}
+@media (max-width:345px){.pic-two .cr-pic{width:50px;right:18px}.pic-two .cr-pic+.cr-pic{display:none}}
 @media (prefers-reduced-motion:reduce){.cr-pic img{transition:none}}
 
 /* skills table: name above the text on phones */
