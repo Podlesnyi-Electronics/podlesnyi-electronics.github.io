@@ -55,18 +55,19 @@ function startBg(cv, sec) {
 var cv = document.getElementById('hero-bg');
 if (cv) startBg(cv, cv.parentNode);
 
-// photos open large on click; without dialog support the link opens the image
+// photos and videos open large on click; without dialog support the link opens the file
 document.querySelectorAll('[data-zoom]').forEach(function (a) {
   if (!window.HTMLDialogElement) return;
   a.addEventListener('click', function (e) {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
-    var d = document.createElement('dialog'), img = new Image(), b = document.createElement('button');
-    d.className = 'zoom'; d.setAttribute('aria-label', a.querySelector('img').alt);
-    img.alt = a.querySelector('img').alt; img.src = a.href;
+    var d = document.createElement('dialog'), alt = a.querySelector('img').alt, film = /\.mp4$/.test(a.href), m = document.createElement(film ? 'video' : 'img'), b = document.createElement('button');
+    d.className = 'zoom'; d.setAttribute('aria-label', alt);
+    if (film) { m.muted = m.controls = m.autoplay = m.playsInline = true; m.width = m.height = 720; } else m.alt = alt;
+    m.src = a.href;
     b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Close');
-    d.append(img, b); document.body.append(d);
-    d.addEventListener('click', function () { d.close(); });
+    d.append(m, b); document.body.append(d);
+    d.addEventListener('click', function (e) { if (!film || e.target !== m) d.close(); });
     d.addEventListener('close', function () { d.remove(); a.focus({ preventScroll: true }); });
     d.showModal();
   });
