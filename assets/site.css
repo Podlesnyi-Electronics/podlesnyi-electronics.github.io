@@ -187,3 +187,7 @@ section#blog.feed{padding:88px 0!important}
 @media (pointer:coarse){.pj-links a{min-height:44px}}
 .spec th{width:38%;background:none!important;border-top:1px solid #DCE3EE;font:600 15px/1.5 'Open Sans',Arial,sans-serif!important;letter-spacing:0!important}.spec tr:first-child>*{border-top:0}.spec td{font-weight:400!important;color:#1E2A3B!important;white-space:normal!important}
 .vid video{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:10px;background:#071A33}
+/* portfolio cards without a page yet */
+.pj-soon{grid-template-rows:auto 1fr;align-self:start}.pj-soon .pj-pic img{height:auto;aspect-ratio:40/21}
+.pj-soon:hover{transform:none;box-shadow:none;border-color:#DCE3EE}.pj-soon:hover .card-t{color:#0B2545}
+.pj-badge{position:absolute;top:14px;right:14px;padding:4px 9px;border-radius:4px;border:1px solid rgba(255,255,255,.75);background:rgba(7,26,51,.6);color:#FFFFFF;font:700 12px/1.2 Montserrat,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
