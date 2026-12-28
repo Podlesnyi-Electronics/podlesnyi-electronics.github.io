@@ -188,6 +188,16 @@ section#blog.feed{padding:88px 0!important}
 .spec th{width:38%;background:none!important;border-top:1px solid #DCE3EE;font:600 15px/1.5 'Open Sans',Arial,sans-serif!important;letter-spacing:0!important}.spec tr:first-child>*{border-top:0}.spec td{font-weight:400!important;color:#1E2A3B!important;white-space:normal!important}
 .vid video{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:10px;background:#071A33}
 /* portfolio cards without a page yet */
-.pj-soon{grid-template-rows:auto 1fr;align-self:start}.pj-soon .pj-pic img{height:auto;aspect-ratio:40/21}
 .pj-soon:hover{transform:none;box-shadow:none;border-color:#DCE3EE}.pj-soon:hover .card-t{color:#0B2545}
 .pj-badge{position:absolute;top:14px;right:14px;padding:4px 9px;border-radius:4px;border:1px solid rgba(255,255,255,.75);background:rgba(7,26,51,.6);color:#FFFFFF;font:700 12px/1.2 Montserrat,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+/* portfolio feed: one sideways row on every screen */
+.rail-box{position:relative;min-width:0}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(320px,82%);gap:24px;margin:-6px 0;padding:6px 0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail .card{scroll-snap-align:start}
+.rail:focus-visible{outline:2px solid #4C86F0;outline-offset:4px;border-radius:12px}
+.rail-btn{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;padding:0 0 4px;border:1px solid #DCE3EE;border-radius:50%;background:#FFFFFF;color:#1F5FD6;font:700 28px/1 Montserrat,Arial,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(7,26,51,.35);transition:background .2s,color .2s}
+.rail-btn[hidden]{display:none}.rail-btn:hover{background:#1F5FD6;color:#FFFFFF}
+.rail-prev{left:-20px}.rail-next{right:-20px}
+@media (max-width:640px){.rail{gap:14px;margin:-6px -16px;padding:6px 16px;scroll-padding:0 16px}.rail-btn{display:none}}
+@media print{.rail{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}.rail-btn{display:none}}

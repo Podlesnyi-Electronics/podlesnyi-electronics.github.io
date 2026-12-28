@@ -131,3 +131,22 @@ addEventListener('scroll', scroll, { passive: true }); addEventListener('resize'
 addEventListener('beforeprint', function () { rows.forEach(function (r) { r.classList.remove('wait'); }); });
 label(); scroll();
 })();
+
+// portfolio feed: side arrows
+(function () {
+var rail = document.querySelector('.rail'); if (!rail) return;
+var prev = document.querySelector('.rail-prev'), next = document.querySelector('.rail-next');
+var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show() {
+  var max = rail.scrollWidth - rail.clientWidth;
+  prev.hidden = rail.scrollLeft < 8; next.hidden = rail.scrollLeft > max - 8;
+}
+function go(dir) {
+  var step = rail.children[1].offsetLeft - rail.children[0].offsetLeft;
+  rail.scrollBy({ left: dir * step * Math.max(1, Math.floor(rail.clientWidth / step)), behavior: still ? 'auto' : 'smooth' });
+}
+prev.addEventListener('click', function () { go(-1); });
+next.addEventListener('click', function () { go(1); });
+rail.addEventListener('scroll', show, { passive: true }); addEventListener('resize', show);
+show();
+})();
